@@ -1,4 +1,4 @@
-# Project 02: Digital Payment Fraud Detection & Risk Mitigation System
+# Digital Payment Fraud Detection & Risk Mitigation System
 
 ## 📌 Executive Summary
 An end-to-end Business Analysis case study for an Automated Payment Fraud Detection and Real-Time Alert Engine. The system evaluates transaction parameters in real time to mitigate unauthorized card activity and streamline fraud dispute workflows.
