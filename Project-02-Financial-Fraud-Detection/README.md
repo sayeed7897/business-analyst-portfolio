@@ -53,6 +53,9 @@ An end-to-end Business Analysis case study for an Automated Payment Fraud Detect
 
 ## 📊 Data Insights & SQL Queries
 
+### 📈 Risk Surveillance & Analytics Dashboard
+![Fraud Detection Dashboard](fraud_detection_dashboard.png)
+
 ```sql
 -- 1. Identify high-risk transaction distribution by hour of day
 SELECT 
