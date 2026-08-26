@@ -68,9 +68,31 @@ An extensive behavioral audit of 350 active customer accounts revealed severe cu
 ##### User Story 1: Automated Inactivity Discount Voucher
 * **Story:** *As a churn-risk customer (inactivity ≥ 30 days), I want to receive an automated personalized discount code so that I am financially incentivized to make a repeat purchase.*
 * **Acceptance Criteria:**
-  ```gherkin
-  Given a customer account has Days_Since_Last_Purchase >= 30
-  And the account status is marked as "Active"
-  When the automated re-engagement engine runs its daily batch audit
-  Then generate a unique 15% discount code valid for 14 calendar days
-  And send an email and push notification containing the voucher code.
+  * **Given** a customer account has `Days_Since_Last_Purchase >= 30`
+  * **And** the account status is marked as "Active"
+  * **When** the automated re-engagement engine runs its daily batch audit
+  * **Then** generate a unique 15% discount code valid for 14 calendar days
+  * **And** send an email and push notification containing the voucher code.
+
+##### User Story 2: Cart Loyalty Tier Upgrade Progress Bar
+* **Story:** *As a Bronze-tier buyer, I want to see my spending progress toward Silver-tier perks during checkout so that I can add more items to qualify for savings.*
+* **Acceptance Criteria:**
+  * **Given** a Bronze-tier customer is reviewing their active cart
+  * **And** cumulative lifetime spend plus cart total is less than $700.00
+  * **When** the cart order summary component mounts
+  * **Then** render a visual progress bar showing the remaining spend needed to unlock Silver tier
+  * **And** display a tooltip detailing upcoming benefits (e.g., free shipping).
+
+##### User Story 3: Automated Low-CSAT Support Escalation
+* **Story:** *As a Customer Support Manager, I want any negative customer rating (≤ 3.5) automatically converted into an urgent ticket so that our care team can resolve friction points before churn occurs.*
+* **Acceptance Criteria:**
+  * **Given** a customer submits an order review
+  * **When** the submitted "Average Rating" is <= 3.5 or satisfaction level is "Unsatisfied"
+  * **Then** generate a high-priority ticket in the support queue within 60 minutes
+  * **And** populate the ticket with customer order history and tier details.
+
+---
+
+#### 6. Formal Specification Download
+The complete, multi-page enterprise Business Requirements Document is available here:  
+👉 **[Download Formal BRD (PDF)](./BRD_Customer_Retention_Optimization.pdf)**
